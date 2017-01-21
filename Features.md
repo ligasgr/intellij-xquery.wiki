@@ -13,3 +13,5 @@
 ![](http://ligasgr.github.io/intellij-xquery/images/features/formatter_settings.png)
 * [Runner](Runner)
 * [Debugger](Debugger)
+* Inspections
+* Flavour selection
