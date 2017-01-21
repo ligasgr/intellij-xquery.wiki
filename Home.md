@@ -1,3 +1,4 @@
 Welcome to the intellij-xquery wiki!
 
-[Features](Features)
+[List of features](Features)
+[Useful shortcuts](Shortcuts)
