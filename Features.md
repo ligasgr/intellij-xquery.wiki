@@ -15,3 +15,4 @@
 * [Debugger](Debugger)
 * Inspections
 * Flavour selection
+* Inserting templates of code
