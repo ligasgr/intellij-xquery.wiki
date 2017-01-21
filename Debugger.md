@@ -1,3 +1,5 @@
+Debugger only works for data sources with Saxon (native) data source types.
+
 * Add breakpoint
 ![](http://ligasgr.github.io/intellij-xquery/images/features/debugger/debugger_add_breakpoint.png)
 * Run parameters
