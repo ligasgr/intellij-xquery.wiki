@@ -1,3 +1,3 @@
 * Search
-* Runner
-* Debugger
+* [Runner](Runner)
+* [Debugger](Debugger)
